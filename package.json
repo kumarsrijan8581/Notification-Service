@@ -1,0 +1,28 @@
+{
+  "name": "notification-service",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.ts",
+  "scripts": {
+    "start": "ts-node main.ts",
+    "build": "tsc",
+    "test": "echo \"No tests configured\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kumarsrijan8581/Notification-Service.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kumarsrijan8581/Notification-Service/issues"
+  },
+  "homepage": "https://github.com/kumarsrijan8581/Notification-Service#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
