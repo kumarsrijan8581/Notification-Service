@@ -21,7 +21,7 @@ export class JobStatusTracker {
   }
 
   getAll(): Array<{ jobId: string; status: NotificationStatus }> {
-    return Array.from(this.statuses, ([jobId, status]) => ({
+    return Array.from(this.statuses).map(([jobId, status]) => ({
       jobId,
       status,
     }));
